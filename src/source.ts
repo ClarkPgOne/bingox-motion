@@ -1,3 +1,5 @@
+import lucideLicense from '../public/lucide-LICENSE.txt?raw'
+import { iconBase } from './motion/icon'
 import type { Item } from './catalog'
 import type { MotionOptions } from './motion/Player'
 import uiRuntime from './motion/ui.ts?raw'
@@ -47,6 +49,14 @@ export function sourceFor(item: Item, options: MotionOptions, scene: string) {
         JSON.stringify(item.english) +
         '} />\n}',
       scene
+        .replace(
+          /^\/\/ SVG geometry adapted from Lucide .*$/m,
+          () => '/* SVG geometry adapted from Lucide and Feather.\n' + lucideLicense.trim() + '\n*/',
+        )
+        .replace(
+          /^import .* from '\.\.\/motion\/icon'$/m,
+          () => 'const iconBase = ' + JSON.stringify(iconBase),
+        )
         .replace(/^import type .*$/gm, '')
         .replace(/^import .* from '\.\.\/motion\/ui'\s*$/m, () =>
           uiRuntime.replace("import { onCleanup } from 'bingox'", ''),

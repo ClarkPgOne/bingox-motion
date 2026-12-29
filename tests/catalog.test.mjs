@@ -99,8 +99,11 @@ test('Every public scene, category and featured link resolves in the standalone 
       await server.ssrLoadModule('/src/catalog.ts')
     const files = await readdir('src/effects')
     assert.equal(scenes.length, catalog.length)
-    assert.ok(scenes.length >= 1000)
-    assert.equal(new Set(scenes.map((item) => item.category)).size, 23)
+    const icons = scenes.filter((item) => item.category.startsWith('icon-'))
+    assert.equal(scenes.length, 1200)
+    assert.equal(icons.length, 200)
+    assert.equal(new Set(icons.map((item) => item.category)).size, 13)
+    assert.equal(new Set(scenes.map((item) => item.category)).size, 36)
     assert.ok(scenes.filter((item) => item.level === 3).length >= 262)
     assert.equal(new Set(featureIds).size, featureIds.length)
     assert.ok(catalog.some((item) => item.release === latestRelease))
@@ -133,17 +136,20 @@ test('All exported examples compile independently using the BingoX compiler and 
   try {
     const { sourceFor, componentName, loadSceneSource } = await server.ssrLoadModule('/src/source.ts')
     // Bound compiler memory as the gallery grows. Keep the same diagnostics for every exported file.
+    const notice = (await readFile('public/lucide-LICENSE.txt', 'utf8')).trim()
     const batchSize = 350
     for (let start = 0; start < catalog.length; start += batchSize) {
       const input = {}
       for (const item of catalog.slice(start, start + batchSize)) {
-        const source = sourceFor(
-          item,
-          { ...item.defaults, duration: 1820, color: '#1a76ff' },
-          await loadSceneSource(item),
-        )
+        const raw = await loadSceneSource(item)
+        const source = sourceFor(item, { ...item.defaults, duration: 1820, color: '#1a76ff' }, raw)
         assert.doesNotMatch(source, /[\p{Script=Han}\p{Script=Katakana}\p{Script=Hiragana}]/u, item.id)
         assert.ok(source.includes('"duration": 1820') && source.includes('#1a76ff'))
+        if (item.category.startsWith('icon-')) {
+          assert.ok(source.includes('const iconBase = '), item.id)
+          assert.ok(!source.includes('../motion/'), item.id)
+          assert.equal(source.includes(notice), raw.includes('adapted from Lucide'), item.id)
+        }
         if (item.components?.length) {
           assert.ok(source.includes("from '@bingox/ui'"), item.id)
           assert.ok(source.includes('@bingox/ui/style.css?inline'), item.id)

@@ -56,8 +56,42 @@ try {
       }
       await page.locator('.header button.language-picker').click()
       assert.equal(await page.locator('.intro h1').textContent(), '动效总览')
+      await page.goto(url + '?lang=zh&category=icon')
+      const cards = page.locator('.card')
+      await cards.first().waitFor()
+      const icons = items.filter((item) => item.category.startsWith('icon-'))
+      assert.deepEqual(
+        (await cards.evaluateAll((nodes) => nodes.map((n) => n.dataset.motion))).sort(),
+        icons.map((item) => item.id).sort(),
+      )
+      const group = page.locator('aside .nav-group').filter({ hasText: '全部图标' })
+      assert.equal(await group.locator('button').count(), 14)
+      assert.equal(Number(await group.locator('small').first().textContent()), icons.length)
+      await group.locator('button').filter({ hasText: '常用操作' }).click()
+      assert.equal(new URL(page.url()).searchParams.get('category'), 'icon-actions')
+      assert.equal(await cards.count(), icons.filter((item) => item.category === 'icon-actions').length)
+      await page.locator('.card[data-motion="icon-copy-check"] .card-name').click()
+      const stage = page.locator('.inspector svg.stage')
+      await stage.waitFor()
+      for (const size of [48, 40, 32, 24, 20, 16]) {
+        await page
+          .locator('.icon-size')
+          .getByRole('button', { name: String(size), exact: true })
+          .click()
+        assert.ok(Math.abs((await stage.boundingBox()).width - size) < 0.1)
+      }
+      await page.locator('.inspector .tabs button').nth(1).click()
+      const code = await page.locator('.inspector pre code').first().textContent()
+      assert.match(code, /"scale": 0.5/)
+      assert.ok(code.includes((await readFile('public/lucide-LICENSE.txt', 'utf8')).trim()))
+      assert.ok(!code.includes('../motion/'))
+      const pending = page.waitForEvent('download')
+      await page.locator('.inspector .tabs .icon-btn').click()
+      const file = await pending
+      assert.equal(file.suggestedFilename(), 'MotionIconCopyCheck.tsx')
+      assert.equal(await readFile(await file.path(), 'utf8'), code)
       assert.deepEqual(errors, [])
-      console.log(engine.name(), 'catalog, example code, deep links and language passed')
+      console.log(engine.name(), 'catalog, icons, export, deep links and language passed')
     } finally {
       await browser.close()
     }

@@ -119,6 +119,12 @@ export const messages = {
   duration: ['Duration', '时长'],
   delay: ['Delay', '延迟'],
   scale: ['Scale', '缩放'],
+  allIcons: ['All icons', '全部图标'],
+  iconIntro: [
+    ' animated icons. Choose a size from 16 to 48 px in the preview.',
+    ' 个小图标动效，可在详情中切换 16 至 48 px 的实际尺寸。',
+  ],
+  iconSize: ['Icon size (px)', '图标尺寸 (px)'],
   easing: ['Easing', '缓动曲线'],
   color: ['Color', '主题色'],
   retryCode: ['Retry loading code', '重新读取代码'],

@@ -12,6 +12,7 @@ import {
   descriptionFor,
   groupName,
   categories,
+  isIcon,
   sections,
   catName,
   featuredGroups,
@@ -130,6 +131,7 @@ const menuGroups = sections
   }))
   .filter((group) => group.entries.length)
 const counts = new Map(categories.map(([id]) => [id, scenes.filter((it) => it.category === id).length]))
+const iconCount = scenes.filter((item) => isIcon(item.category)).length
 const componentNames = Array.from(new Set(items.flatMap((item) => item.components || []))).sort()
 const latestCount = scenes.filter((item) => firstReleaseOf(item) === latestRelease).length
 
@@ -150,7 +152,11 @@ function groupResults(results: Item[], grouped: boolean, heading: string, batch:
 }
 
 export default function App() {
-  let category = 'overview'
+  const requested = new URLSearchParams(location.search).get('category')
+  let category: string =
+    requested === 'icon'
+      ? 'icon'
+      : (categories.find(([key]) => key === requested && counts.get(key))?.[0] ?? 'overview')
   let batch = 0
   let expanded = false
   let saved = favorites()
@@ -176,7 +182,9 @@ export default function App() {
       ? t('overview')
       : category === 'favorites'
         ? t('favorites')
-        : catName(category),
+        : category === 'icon'
+          ? groupName('图标动效')
+          : catName(category),
   )
   const inSearch = derived(() => query.trim().length > 0)
   const filtered = derived(() => Boolean(engine || difficulty || release || component))
@@ -185,7 +193,11 @@ export default function App() {
       query,
       (item) =>
         (category === 'overview' ||
-          (category === 'favorites' ? saved.includes(item.id) : sceneCategory(item) === category)) &&
+          (category === 'favorites'
+            ? saved.includes(item.id)
+            : category === 'icon'
+              ? isIcon(sceneCategory(item))
+              : sceneCategory(item) === category)) &&
         (!release || (firstReleaseOf(item) === release && item.release === release)) &&
         (!engine || item.engine === engine) &&
         (!component ||
@@ -236,6 +248,11 @@ export default function App() {
   function go(section: string) {
     compactSearch = false
     category = section
+    const url = new URL(location.href)
+    if (section === 'icon' || categories.some(([key]) => key === section))
+      url.searchParams.set('category', section)
+    else url.searchParams.delete('category')
+    history.replaceState(history.state, '', url)
     clearFilters()
     query = ''
     filterOpen = false
@@ -325,6 +342,13 @@ export default function App() {
               {groupName(groupTitle)}
               <Icon name="down" size={14} />
             </summary>
+            {groupTitle === '图标动效' && (
+              <button class={category === 'icon' ? 'chosen' : ''} onClick={() => go('icon')}>
+                <Icon name="grid" />
+                {t('allIcons')}
+                <small>{iconCount}</small>
+              </button>
+            )}
             {entries.map(([id, , icon]) => (
               <button class={category === id ? 'chosen' : ''} onClick={() => go(id)}>
                 <Icon name={icon} />
@@ -501,8 +525,12 @@ export default function App() {
               ) : (
                 <span>
                   {t('total')}
-                  <b>{scenes.filter((item) => item.category === category).length}</b>
-                  {t('categoryIntro')}
+                  <b>
+                    {category === 'icon'
+                      ? iconCount
+                      : scenes.filter((item) => item.category === category).length}
+                  </b>
+                  {category === 'icon' || isIcon(category) ? t('iconIntro') : t('categoryIntro')}
                 </span>
               )}
             </p>
@@ -661,7 +689,15 @@ export default function App() {
                   <small>{group().entries.length}</small>
                 </h2>
               )}
-              <div class={list ? 'gallery rows' : 'gallery'}>
+              <div
+                class={
+                  list
+                    ? 'gallery rows'
+                    : group().entries.every((item) => isIcon(item.category))
+                      ? 'gallery icon-grid'
+                      : 'gallery'
+                }
+              >
                 <For each={group().entries} by={(item) => item.id}>
                   {(entry) => (
                     <Card
