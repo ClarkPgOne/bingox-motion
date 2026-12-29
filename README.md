@@ -1,6 +1,12 @@
 # BingoX Motion
 
-Explore **1,000 interactive CSS animations across 23 categories**, built with [BingoX](https://github.com/ClarkPgOne/bingox). Search by name, tag, or component in English or Simplified Chinese. Adjust the timing and colors, then copy the source or download a standalone TSX component with your settings.
+Explore **1,200 interactive CSS animations across 36 categories**, built with [BingoX](https://github.com/ClarkPgOne/bingox). Search by name, tag, or component in English or Simplified Chinese. Adjust the timing and colors, then copy the source or download a standalone TSX component with your settings.
+
+## Animated icons
+
+Choose **Animated icons** or open `/?category=icon` to browse 200 icons in 13 categories. Try [Quick Menu](src/effects/icon-quick-fan.tsx), [Mirror Draw](src/effects/icon-mirror-draw.tsx), or [Windshield Wiper](src/effects/icon-windshield-wipe.tsx).
+
+Pick a size from 16 to 48 px, adjust the animation, and share the link. Copied and downloaded TSX components include the shared icon styles.
 
 ## Run the gallery
 
@@ -57,3 +63,5 @@ Catalog tests compile the standalone exports. Browser tests exercise the gallery
 ## License
 
 [MIT](LICENSE). Bundled dependencies retain their own licenses.
+
+Of the 200 icons, 56 use original artwork and 144 adapt SVG paths from Lucide. Keep the [Lucide and Feather notices](public/lucide-LICENSE.txt) with those paths. Standalone exports include the applicable notices.

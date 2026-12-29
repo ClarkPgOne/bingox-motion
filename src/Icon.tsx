@@ -1,4 +1,5 @@
 const paths: Record<string, string> = {
+  smile: 'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M9 10v.6m6-.6v.6M8.5 14q3.5 4.5 7 0',
   form: 'M4 5h16v14H4zM8 9h8M8 13h5M8 16h2',
   compass: 'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M16 8l-2 6-6 2 2-6z',
   popup: 'M4 13V4h11v3M9 10h12v10H9zM9 13h12',

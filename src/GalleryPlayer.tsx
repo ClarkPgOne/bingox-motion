@@ -2,7 +2,7 @@ import { t } from './i18n'
 import { onCleanup } from 'bingox'
 import { Player, type Build, type MotionOptions } from './motion/Player'
 import { buildFor } from './library'
-import type { Item } from './catalog'
+import { isIcon, type Item } from './catalog'
 
 // A gallery card or detail view has a stable item ID for the lifetime of its BingoX scope.
 export function GalleryPlayer(props: {
@@ -15,7 +15,9 @@ export function GalleryPlayer(props: {
 }) {
   // Open adjacent cards on opposite halves of the wipe so they don't all hold on the same slide.
   // The 0.5.0 Canvas transitions have a built-in 0.52 radian phase offset.
-  function thumbnailPhase() {
+  function initialPhase() {
+    // Keep all strokes visible when reduced motion starts a drawing mid-gesture.
+    if (isIcon(props.item.category)) return 0
     if (!props.thumbnail || props.item.category !== 'transition') return
     const reverse = props.item.engine === 'Canvas' && props.item.id.length % 2 === 1
     const offset = props.item.release === '0.5.0' ? 0.52 / (2 * Math.PI) : 0
@@ -44,7 +46,7 @@ export function GalleryPlayer(props: {
           paused={props.paused}
           restart={props.restart}
           label={props.label}
-          initialPhase={thumbnailPhase()}
+          initialPhase={initialPhase()}
         />
       )}
       {failed && (

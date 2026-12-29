@@ -26411,5 +26411,5400 @@
     "components": [
       "Icon"
     ]
+  },
+  {
+    "id": "icon-quick-fan",
+    "category": "icon-actions",
+    "title": "扇形菜单",
+    "english": "Quick Menu",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "快捷",
+      "操作",
+      "展开",
+      "加号",
+      "shortcuts",
+      "radial"
+    ],
+    "description": "加号转成叉号，三个快捷入口沿扇面依次弹出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5655d9",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-hold-press",
+    "category": "icon-actions",
+    "title": "长按确认",
+    "english": "Hold to Confirm",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "手势",
+      "按住",
+      "进度",
+      "press",
+      "gesture"
+    ],
+    "description": "指尖落下，计时环沿按压点合拢，松手时圆环向外散开。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2450,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#146bd1",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-swipe-bin",
+    "category": "icon-actions",
+    "title": "滑动删除",
+    "english": "Swipe to Delete",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "左滑",
+      "列表",
+      "回收站",
+      "remove",
+      "trash"
+    ],
+    "description": "列表项向左压缩露出垃圾桶，桶盖掀开，条目折起落入桶中。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d04461",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-snap-dock",
+    "category": "icon-actions",
+    "title": "拖入停靠栏",
+    "english": "Dock an Item",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "拖放",
+      "吸附",
+      "停靠",
+      "容器",
+      "drag",
+      "drop",
+      "dock"
+    ],
+    "description": "悬浮方块沿弧线落入空位，两侧的图标让开后向内靠拢。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2360,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#09877a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-rename-field",
+    "category": "icon-actions",
+    "title": "就地重命名",
+    "english": "Inline Rename",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "名称",
+      "选中",
+      "光标",
+      "编辑",
+      "rename",
+      "caret"
+    ],
+    "description": "原名称被选中，输入光标退回开头，再随新名称逐段前移。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2700,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8354c5",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-pull-reload",
+    "category": "icon-actions",
+    "title": "下拉更新",
+    "english": "Pull to Refresh",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "列表",
+      "下拉",
+      "刷新",
+      "pull",
+      "reload"
+    ],
+    "description": "列表下移带出刷新箭头，松开时箭头转动，列表回弹到顶端。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2160,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#177ac9",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-pin",
+    "category": "icon-actions",
+    "title": "图钉落位",
+    "english": "Pin Snap",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "固定",
+      "置顶",
+      "pin",
+      "pushpin"
+    ],
+    "description": "图钉从斜向转正，针尖落定时，底线向两侧弹开。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1450,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3768ea",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-search",
+    "category": "icon-actions",
+    "title": "镜内寻点",
+    "english": "Search Sweep",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "搜索",
+      "查找",
+      "放大镜",
+      "查找定位",
+      "search",
+      "find",
+      "zoom"
+    ],
+    "description": "放大镜扫过目标，镜片中心的四条短线向内收拢，标出命中点。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#2c67db",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-sliders",
+    "category": "icon-actions",
+    "title": "滑钮调音",
+    "english": "Slider Mix",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "筛选",
+      "设置",
+      "调节",
+      "控制台",
+      "音量",
+      "mixer",
+      "filter",
+      "tune",
+      "settings"
+    ],
+    "description": "三枚滑钮按不同节拍交错滑动，依次停在新的刻度。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2400,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8050d6",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-trash",
+    "category": "icon-actions",
+    "title": "纸团入篓",
+    "english": "Bin Toss",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "删除",
+      "垃圾桶",
+      "回收站",
+      "trash",
+      "delete",
+      "remove"
+    ],
+    "description": "桶盖向左让开，纸团翻滚落入桶中，桶身受力顿一下。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1950,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#dc4b56",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-clipboard",
+    "category": "icon-actions",
+    "title": "粘贴确认",
+    "english": "Paste Check",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "复制",
+      "粘贴",
+      "剪贴板",
+      "成功",
+      "copy",
+      "clipboard",
+      "paste",
+      "done"
+    ],
+    "description": "纸页滑到夹子下方，夹子压紧后，勾线从左到右写完。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1700,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#068782",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-download",
+    "category": "icon-actions",
+    "title": "下载入槽",
+    "english": "Download Dock",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "下载",
+      "保存",
+      "完成",
+      "箭头",
+      "download",
+      "save",
+      "complete"
+    ],
+    "description": "箭头落入托盘时压低底边，随后从落点向两侧铺开进度条。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#4861dd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-copy-check",
+    "category": "icon-actions",
+    "title": "复制完成",
+    "english": "Copy Check",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "copy-check",
+      "常用操作",
+      "Actions"
+    ],
+    "description": "「复制完成」对勾从短边开始写入，落笔时略微加粗。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 1850,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-settings",
+    "category": "icon-actions",
+    "title": "设置",
+    "english": "Settings",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "settings",
+      "常用操作",
+      "Actions"
+    ],
+    "description": "「设置」逐格转动，短暂停顿后回弹卡紧。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-share-2",
+    "category": "icon-actions",
+    "title": "分享",
+    "english": "Share",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "share-2",
+      "常用操作",
+      "Actions"
+    ],
+    "description": "「分享」连接线依次点亮，信号传递到各个节点。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-save",
+    "category": "icon-actions",
+    "title": "保存",
+    "english": "Save",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "save",
+      "常用操作",
+      "Actions"
+    ],
+    "description": "「保存」向上提起后落下，底部受力回弹。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-zoom-in",
+    "category": "icon-actions",
+    "title": "放大",
+    "english": "Zoom In",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "zoom-in",
+      "常用操作",
+      "Actions"
+    ],
+    "description": "「放大」从中心向外放大，停稳后缩回。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-refresh-cw",
+    "category": "icon-actions",
+    "title": "刷新",
+    "english": "Refresh Cw",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "refresh-cw",
+      "常用操作",
+      "Actions"
+    ],
+    "description": "「刷新」绕中心旋转一圈，停顿后重复。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-undo-2",
+    "category": "icon-actions",
+    "title": "撤销",
+    "english": "Undo 2",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "undo-2",
+      "常用操作",
+      "Actions"
+    ],
+    "description": "「撤销」先反向蓄力，再向左滑动并缓缓回位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1650,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-toggle-right",
+    "category": "icon-actions",
+    "title": "开启",
+    "english": "Toggle Right",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "toggle-right",
+      "常用操作",
+      "Actions"
+    ],
+    "description": "「开启」滑块横移到另一端，短暂停留后滑回。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-detour",
+    "category": "icon-arrows",
+    "title": "绕行指引",
+    "english": "Detour",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "绕过",
+      "导航",
+      "道路",
+      "障碍",
+      "route",
+      "bypass"
+    ],
+    "description": "直行路径遇到障碍，箭头绕上方的弧线回到原来的方向。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2500,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#1d879e",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-back",
+    "category": "icon-arrows",
+    "title": "菜单折返",
+    "english": "Menu to Back",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "菜单",
+      "返回",
+      "导航",
+      "箭头",
+      "navigation",
+      "arrow"
+    ],
+    "description": "菜单中线向左伸出，上下两条线向同一点折叠，拼成返回箭头。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1500,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#265ad9",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-house",
+    "category": "icon-arrows",
+    "title": "首页",
+    "english": "House",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "house",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「首页」向上提起后落下，底部受力回弹。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-compass",
+    "category": "icon-arrows",
+    "title": "指南针",
+    "english": "Compass",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "compass",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「指南针」指针绕轴摆动，越过目标后轻轻回拨。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-navigation",
+    "category": "icon-arrows",
+    "title": "指向",
+    "english": "Navigation",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "navigation",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「指向」蓄力后斜向右上方冲出，再回到起点。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-arrow-down-a-z",
+    "category": "icon-arrows",
+    "title": "字母正序",
+    "english": "Sort A to Z",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "arrow-down-a-z",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「字母正序」箭头先回缩，再向下推进，最后归位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-arrow-right-left",
+    "category": "icon-arrows",
+    "title": "横向交换",
+    "english": "Arrow Right Left",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "arrow-right-left",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「横向交换」两侧沿相反方向错开再换回。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-external-link",
+    "category": "icon-arrows",
+    "title": "外部链接",
+    "english": "External Link",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "external-link",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「外部链接」蓄力后斜向右上方冲出，再回到起点。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-move",
+    "category": "icon-arrows",
+    "title": "自由移动",
+    "english": "Move",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "move",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「自由移动」各部分沿中心射线散开，随后回收。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-expand",
+    "category": "icon-arrows",
+    "title": "向外展开",
+    "english": "Expand Icon",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "expand",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「向外展开」沿图形中心分离，再重新拼合。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2450,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-split",
+    "category": "icon-arrows",
+    "title": "路径分流",
+    "english": "Split",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "split",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「路径分流」先描主干，信号随后分散到各支路。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-log-in",
+    "category": "icon-arrows",
+    "title": "进入",
+    "english": "Log In",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "log-in",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「进入」先反向蓄力，再向右滑动并缓缓回位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1700,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-signpost",
+    "category": "icon-arrows",
+    "title": "方向路牌",
+    "english": "Signpost",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "signpost",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「方向路牌」绕上方支点摆动，幅度逐渐减小。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1700,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-route",
+    "category": "icon-arrows",
+    "title": "路线描绘",
+    "english": "Route",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "route",
+      "方向导航",
+      "Navigation"
+    ],
+    "description": "「路线描绘」连接线依次点亮，信号传递到各个节点。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-page-tear",
+    "category": "icon-files",
+    "title": "拆分文档",
+    "english": "Split Page",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "拆页",
+      "拆分",
+      "分割",
+      "split",
+      "page",
+      "tear"
+    ],
+    "description": "虚线从左向右切开文档，上下两页沿切口分离。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2490,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#2963d1",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-redact-lines",
+    "category": "icon-files",
+    "title": "文档脱敏",
+    "english": "Redact Text",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "隐私",
+      "敏感",
+      "遮挡",
+      "privacy",
+      "redact"
+    ],
+    "description": "遮盖条先后划过两处敏感字段，保留其他行的原文。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2650,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#724ac0",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-clip-attach",
+    "category": "icon-files",
+    "title": "夹入附件",
+    "english": "Clip Attachment",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "上传",
+      "附件",
+      "回形针",
+      "关联",
+      "attachment",
+      "paperclip"
+    ],
+    "description": "回形针旋到纸张右上角，内环滑过纸边后夹紧。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#0b837a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-folder",
+    "category": "icon-files",
+    "title": "文件夹探页",
+    "english": "Folder Peek",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "打开",
+      "文档",
+      "folder",
+      "open",
+      "file"
+    ],
+    "description": "文件夹前盖向外翻，纸页从夹层中斜着探出，再滑回原位。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#db7c0d",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-archive",
+    "category": "icon-files",
+    "title": "归档扣锁",
+    "english": "Archive Latch",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "归档",
+      "收纳",
+      "存档",
+      "archive",
+      "box"
+    ],
+    "description": "盒盖沿铰链掀起再扣下，横向拉手随即收拢，变成圆形锁扣。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1850,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#098878",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-bookmark",
+    "category": "icon-files",
+    "title": "书签穿带",
+    "english": "Ribbon Mark",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "收藏",
+      "书签",
+      "稍后阅读",
+      "标记",
+      "save",
+      "bookmark",
+      "reading"
+    ],
+    "description": "彩带穿过横槽垂下，末端的燕尾轻轻摆动，空心书签随之填满。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#b94f96",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-file-code",
+    "category": "icon-files",
+    "title": "代码文件",
+    "english": "File Code",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "file-code",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「代码文件」短笔画按阅读顺序逐行写入。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-file-key",
+    "category": "icon-files",
+    "title": "解密文件",
+    "english": "File Key",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "file-key",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「解密文件」偏转到一侧，回正时略微越过中线。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-file-spreadsheet",
+    "category": "icon-files",
+    "title": "表格文件",
+    "english": "File Spreadsheet",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "file-spreadsheet",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「表格文件」短笔画按阅读顺序逐行写入。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2000,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-file-check",
+    "category": "icon-files",
+    "title": "文件核验",
+    "english": "File Check",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "file-check",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「文件核验」沿原笔画逐笔勾出轮廓。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-folder-sync",
+    "category": "icon-files",
+    "title": "文件夹同步",
+    "english": "Folder Sync",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "folder-sync",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「文件夹同步」内部转动，外轮廓保持稳定。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-folder-tree",
+    "category": "icon-files",
+    "title": "目录树",
+    "english": "Folder Tree",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "folder-tree",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「目录树」连接线依次点亮，信号传递到各个节点。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-book-open",
+    "category": "icon-files",
+    "title": "翻开书本",
+    "english": "Book Open",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "book-open",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「翻开书本」从折叠状态向外展开，再收回到原位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1850,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-notebook-pen",
+    "category": "icon-files",
+    "title": "手帐书写",
+    "english": "Notebook Pen",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "notebook-pen",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「手帐书写」沿书写方向移动，笔尖留下一道短线。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-printer",
+    "category": "icon-files",
+    "title": "打印输出",
+    "english": "Printer",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "printer",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「打印输出」先反向蓄力，再向下滑动并缓缓回位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-inbox",
+    "category": "icon-files",
+    "title": "收件箱",
+    "english": "Inbox",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "inbox",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「收件箱」向上提起后落下，底部受力回弹。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-shredder",
+    "category": "icon-files",
+    "title": "碎纸机",
+    "english": "Shredder",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "shredder",
+      "文件文档",
+      "Files"
+    ],
+    "description": "「碎纸机」笔画依次向下收束，再从顶部展开。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2400,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-reply-thread",
+    "category": "icon-social",
+    "title": "对话分支",
+    "english": "Reply Thread",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "评论",
+      "楼中楼",
+      "回复",
+      "讨论",
+      "comments",
+      "replies",
+      "thread"
+    ],
+    "description": "首条评论下方长出支线，两条回复沿支线依次展开。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2440,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#4764d6",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-speaker-handoff",
+    "category": "icon-social",
+    "title": "轮流发言",
+    "english": "Speaker Handoff",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "通话",
+      "会议",
+      "连麦",
+      "说话",
+      "voice",
+      "meeting",
+      "talk"
+    ],
+    "description": "两位参会者交替发言，声波从当前发言人一侧向外扩散。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 3020,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9b409a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-flight",
+    "category": "icon-social",
+    "title": "纸机起飞",
+    "english": "Paper Flight",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "发送",
+      "纸飞机",
+      "消息",
+      "send",
+      "plane",
+      "message"
+    ],
+    "description": "纸飞机短暂后撤，沿右上方飞出，留下两道渐短的航迹。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1850,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#2082c5",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-bell",
+    "category": "icon-social",
+    "title": "铃舌轻敲",
+    "english": "Bell Chime",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "铃铛",
+      "通知",
+      "提醒",
+      "响铃",
+      "notification",
+      "alert"
+    ],
+    "description": "铃罩绕顶部摆动，铃舌慢半拍敲向两侧，声纹在触碰时亮起。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d07a08",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-heart",
+    "category": "icon-social",
+    "title": "心跳描线",
+    "english": "Heart Trace",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "喜欢",
+      "爱心",
+      "心电图",
+      "点赞",
+      "收藏",
+      "like",
+      "pulse",
+      "favorite"
+    ],
+    "description": "心电线从左到右穿过爱心，峰值带动心形收缩，再舒展开。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#e4416b",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-mail-open",
+    "category": "icon-social",
+    "title": "拆开信封",
+    "english": "Mail Open",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "mail-open",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「拆开信封」从折叠状态向外展开，再收回到原位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-message-circle-more",
+    "category": "icon-social",
+    "title": "输入消息",
+    "english": "Typing",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "message-circle-more",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「输入消息」各部分错开节拍，形成一轮起伏。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9d4f9c",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-phone-incoming",
+    "category": "icon-social",
+    "title": "接听电话",
+    "english": "Phone Incoming",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "phone-incoming",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「接听电话」从高处俯冲，接近底边时减速。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9d4f9c",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-user-plus",
+    "category": "icon-social",
+    "title": "添加好友",
+    "english": "User Plus",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "user-plus",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「添加好友」局部先收拢，再向外弹出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1850,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-users-collaboration",
+    "category": "icon-social",
+    "title": "协同交流",
+    "english": "Collaboration",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "users-collaboration",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「协同交流」连接线依次点亮，信号传递到各个节点。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-bot-message-square",
+    "category": "icon-social",
+    "title": "机器人回复",
+    "english": "Bot Chat",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "bot-message-square",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「机器人回复」局部先收拢，再向外弹出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-megaphone",
+    "category": "icon-social",
+    "title": "广播通知",
+    "english": "Megaphone",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "megaphone",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「广播通知」左右快速摆动，逐次减小振幅。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-mic",
+    "category": "icon-social",
+    "title": "语音输入",
+    "english": "Mic",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "mic",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「语音输入」收缩与舒张交替，形成连贯的双拍。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-video",
+    "category": "icon-social",
+    "title": "视频通话",
+    "english": "Video",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "video",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「视频通话」亮色在轮廓内短暂闪过，再柔和淡出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-thumbs-up",
+    "category": "icon-social",
+    "title": "赞同",
+    "english": "Thumbs Up",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "thumbs-up",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「赞同」先压低，再向上翘起点赞。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1850,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-party-popper",
+    "category": "icon-social",
+    "title": "派对礼炮",
+    "english": "Party Popper",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "party-popper",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「派对礼炮」内部亮起，短线从四周向外迸发。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2500,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-handshake",
+    "category": "icon-social",
+    "title": "握手致意",
+    "english": "Handshake",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "handshake",
+      "社交通信",
+      "Social"
+    ],
+    "description": "「握手致意」上下握动两次，第二次幅度稍小。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9d4f9c",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-range-loop",
+    "category": "icon-media",
+    "title": "片段循环",
+    "english": "Loop Region",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "音频",
+      "时间线",
+      "片段",
+      "循环",
+      "区间",
+      "A-B",
+      "loop",
+      "trim"
+    ],
+    "description": "入点和出点限定播放区间，播放头到达右端后立即跳回左端。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2950,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#096db6",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-audio-crossfade",
+    "category": "icon-media",
+    "title": "交叉淡化",
+    "english": "Crossfade",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "混音",
+      "音轨",
+      "音量",
+      "交叉",
+      "淡入",
+      "淡出",
+      "mix",
+      "fade"
+    ],
+    "description": "左侧音轨渐弱，右侧渐强，两个电平在交叉点等高。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2940,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8a47ce",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-play",
+    "category": "icon-media",
+    "title": "播放切换",
+    "english": "Play to Pause",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "播放",
+      "暂停",
+      "视频",
+      "音乐",
+      "play",
+      "pause",
+      "media"
+    ],
+    "description": "播放三角形从中间分开，两片斜边同步拉直，成为暂停双杠。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1650,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3469ed",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-speaker",
+    "category": "icon-media",
+    "title": "声浪递送",
+    "english": "Sound Waves",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "音量",
+      "音响",
+      "扬声器",
+      "喇叭",
+      "volume",
+      "speaker",
+      "audio"
+    ],
+    "description": "振膜向前推动，近处的短弧先亮，外侧的长弧随后向外扩开。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197f9b",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-camera",
+    "category": "icon-media",
+    "title": "快门闪光",
+    "english": "Flash Shot",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "拍照",
+      "相机",
+      "对焦",
+      "camera",
+      "focus",
+      "shutter"
+    ],
+    "description": "镜头先对焦再收缩，机身轻轻下沉，右上角闪光灯亮起。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5962ce",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-circle-pause",
+    "category": "icon-media",
+    "title": "暂停播放",
+    "english": "Circle Pause",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "circle-pause",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「暂停播放」按下时向内收缩，松开后轻弹两次。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-skip-forward",
+    "category": "icon-media",
+    "title": "下一首",
+    "english": "Skip Forward",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "skip-forward",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「下一首」先反向蓄力，再向右滑动并缓缓回位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-headphones",
+    "category": "icon-media",
+    "title": "耳机律动",
+    "english": "Headphones Icon",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "headphones",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「耳机律动」收缩与舒张交替，形成连贯的双拍。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-audio-waveform",
+    "category": "icon-media",
+    "title": "声音波形",
+    "english": "Audio Waveform",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "audio-waveform",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「声音波形」收缩与舒张交替，形成连贯的双拍。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-clapperboard",
+    "category": "icon-media",
+    "title": "场记板开合",
+    "english": "Clapperboard",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "clapperboard",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「场记板开合」以支点为轴展开再扣合。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2400,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-film",
+    "category": "icon-media",
+    "title": "胶片过片",
+    "english": "Film",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "film",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「胶片过片」内部笔画从上向下滚动。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2600,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-cast",
+    "category": "icon-media",
+    "title": "投屏连接",
+    "english": "Cast",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "cast",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「投屏连接」信号从中心向外荡开，逐渐淡出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9d4f9c",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-repeat-1",
+    "category": "icon-media",
+    "title": "单曲循环",
+    "english": "Repeat 1",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "repeat-1",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「单曲循环」双箭头转动，中央的数字始终保持直立。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-switch-camera",
+    "category": "icon-media",
+    "title": "镜头切换",
+    "english": "Switch Camera",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "switch-camera",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「镜头切换」同步箭头沿圆周转动，减速后停稳。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-closed-caption",
+    "category": "icon-media",
+    "title": "无障碍字幕",
+    "english": "Closed Caption",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "closed-caption",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「无障碍字幕」短笔画按阅读顺序逐行写入。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 1900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-guitar",
+    "category": "icon-media",
+    "title": "吉他拨弦",
+    "english": "Guitar",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "guitar",
+      "影音播放",
+      "Media"
+    ],
+    "description": "「吉他拨弦」左右快速摆动，逐次减小振幅。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-debug-step",
+    "category": "icon-devices",
+    "title": "断点单步",
+    "english": "Debug Step",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "代码",
+      "开发",
+      "调试",
+      "断点",
+      "单步",
+      "debugger",
+      "breakpoint"
+    ],
+    "description": "执行指针逐行下移，在断点处停下，断点亮起后继续执行。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2780,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#18837d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-smartphone-charging",
+    "category": "icon-devices",
+    "title": "手机充电",
+    "english": "Phone Charge",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "smartphone-charging",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「手机充电」亮色在轮廓内短暂闪过，再柔和淡出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-keyboard",
+    "category": "icon-devices",
+    "title": "键盘输入",
+    "english": "Keyboard",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "keyboard",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「键盘输入」短笔画按阅读顺序逐行写入。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-cpu",
+    "category": "icon-devices",
+    "title": "处理器",
+    "english": "CPU",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "cpu",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「处理器」信号沿外侧触点依次传递。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2650,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-terminal",
+    "category": "icon-devices",
+    "title": "终端输入",
+    "english": "Terminal",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "terminal",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「终端输入」短笔画按阅读顺序逐行写入。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1550,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-code-xml",
+    "category": "icon-devices",
+    "title": "标签代码",
+    "english": "Code XML",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "code-xml",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「标签代码」沿图形中心分离，再重新拼合。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9d4f9c",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-wifi",
+    "category": "icon-devices",
+    "title": "无线网络",
+    "english": "Wifi",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "wifi",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「无线网络」信号从中心向外荡开，逐渐淡出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-bluetooth",
+    "category": "icon-devices",
+    "title": "蓝牙配对",
+    "english": "Bluetooth",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "bluetooth",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「蓝牙配对」沿原笔画逐笔勾出轮廓。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-git-branch",
+    "category": "icon-devices",
+    "title": "代码分支",
+    "english": "Git Branch",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "git-branch",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「代码分支」先描主干，信号随后分散到各支路。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-git-merge",
+    "category": "icon-devices",
+    "title": "合入分支",
+    "english": "Git Merge",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "git-merge",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「合入分支」连接线依次点亮，信号传递到各个节点。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-bug",
+    "category": "icon-devices",
+    "title": "程序错误",
+    "english": "Bug",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "bug",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「程序错误」左右快速摆动，逐次减小振幅。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1850,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-database",
+    "category": "icon-devices",
+    "title": "数据库",
+    "english": "Database",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "database",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「数据库」各层依次拉开距离，再滑回原位。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2000,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-server",
+    "category": "icon-devices",
+    "title": "服务器",
+    "english": "Server",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "server",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「服务器」信号从中心向外荡开，逐渐淡出。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-robot-arm",
+    "category": "icon-devices",
+    "title": "机械臂作业",
+    "english": "Robot Arm",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "robot-arm",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "机械臂绕关节俯下夹取零件，随后抬起。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2350,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-webhook",
+    "category": "icon-devices",
+    "title": "回调事件",
+    "english": "Webhook",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "webhook",
+      "设备科技",
+      "Devices"
+    ],
+    "description": "「回调事件」沿圆周加速转动，再缓缓停住。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-mirror-draw",
+    "category": "icon-design",
+    "title": "镜像绘制",
+    "english": "Mirror Draw",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "对称",
+      "画笔",
+      "反射",
+      "镜像",
+      "symmetry",
+      "reflect"
+    ],
+    "description": "两条笔迹以虚线为对称轴同步延伸，勾出一对蝶翼。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2760,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9949bf",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-corner-round",
+    "category": "icon-design",
+    "title": "圆角调节",
+    "english": "Round Corners",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "半径",
+      "圆角",
+      "控制柄",
+      "radius",
+      "handle"
+    ],
+    "description": "控制点沿对角线滑动，方框四角随半径连续变圆。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2540,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#147da7",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-onion-skin",
+    "category": "icon-design",
+    "title": "洋葱皮预览",
+    "english": "Onion Skin",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "逐帧",
+      "残影",
+      "动画",
+      "帧",
+      "animation",
+      "frames",
+      "ghosts"
+    ],
+    "description": "实心球沿抛物线逐帧前进，前后两帧以浅色轮廓保留。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#cd5f2b",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-pixel-snap",
+    "category": "icon-design",
+    "title": "像素吸附",
+    "english": "Pixel Snap",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "像素",
+      "网格",
+      "拖动",
+      "对齐",
+      "pixel",
+      "grid",
+      "align"
+    ],
+    "description": "浮动色块靠近网格，横纵参考线依次亮起，色块扣入格点。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5964d5",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-pipette",
+    "category": "icon-design",
+    "title": "吸取颜色",
+    "english": "Pipette",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "pipette",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「吸取颜色」从高处俯冲，接近底边时减速。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9d4f9c",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-palette",
+    "category": "icon-design",
+    "title": "调色盘",
+    "english": "Palette",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "palette",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「调色盘」向两侧交替倾斜，回到水平位置。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-pen-tool",
+    "category": "icon-design",
+    "title": "钢笔锚点",
+    "english": "Pen Tool",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "pen-tool",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「钢笔锚点」亮线沿轮廓行进，带出笔画转折。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-layers",
+    "category": "icon-design",
+    "title": "图层展开",
+    "english": "Layers",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "layers",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「图层展开」各层依次拉开距离，再滑回原位。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1950,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-eraser",
+    "category": "icon-design",
+    "title": "橡皮擦除",
+    "english": "Eraser",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "eraser",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「橡皮擦除」沿斜线来回擦过两次。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-paint-bucket",
+    "category": "icon-design",
+    "title": "倾倒颜料",
+    "english": "Paint Pour",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "paint-bucket",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「倾倒颜料」先向后倾斜蓄力，再绕底部倾倒。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-lasso-select",
+    "category": "icon-design",
+    "title": "套索选中",
+    "english": "Lasso Select",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "lasso-select",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「套索选中」沿原笔画逐笔勾出轮廓。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2400,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-ruler",
+    "category": "icon-design",
+    "title": "标尺测量",
+    "english": "Ruler",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "ruler",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「标尺测量」向左右两端拉伸，回缩时带一点弹性。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-wand-sparkles",
+    "category": "icon-design",
+    "title": "魔法棒",
+    "english": "Wand Sparkles",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "wand-sparkles",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「魔法棒」内部亮起，短线从四周向外迸发。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2500,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-text-cursor-input",
+    "category": "icon-design",
+    "title": "文本插入",
+    "english": "Text Caret",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "text-cursor-input",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「文本插入」光标轻闪两次，短暂停留后再次亮起。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-align-horizontal-space-between",
+    "category": "icon-design",
+    "title": "水平分布",
+    "english": "Even Spacing",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "align-horizontal-space-between",
+      "设计编辑",
+      "Design"
+    ],
+    "description": "「水平分布」各部分沿中心射线散开，随后回收。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2450,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9d4f9c",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-freeze-column",
+    "category": "icon-data",
+    "title": "冻结首列",
+    "english": "Freeze Column",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "表格",
+      "固定",
+      "滚动",
+      "冻结",
+      "sticky",
+      "grid",
+      "freeze",
+      "column"
+    ],
+    "description": "第一列固定，右侧单元格向左滑入列下，再滑回原位。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2640,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#167bba",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-transpose-grid",
+    "category": "icon-data",
+    "title": "行列转置",
+    "english": "Transpose",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "矩阵",
+      "数据",
+      "转置",
+      "表格",
+      "transpose",
+      "matrix"
+    ],
+    "description": "对角线上的格子保持不动，其余格子成对交换，首行变成首列。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2610,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#6256d9",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-flow-bands",
+    "category": "icon-data",
+    "title": "桑基流向",
+    "english": "Sankey Flow",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "流向",
+      "分配",
+      "比例",
+      "数据",
+      "桑基",
+      "sankey",
+      "flow"
+    ],
+    "description": "一股流量按比例分成两束，亮点沿宽窄不同的支路到达终点。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2400,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#008276",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-conversion-funnel",
+    "category": "icon-data",
+    "title": "转化漏斗",
+    "english": "Sales Funnel",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "转化",
+      "分析",
+      "漏斗",
+      "访客",
+      "funnel",
+      "conversion"
+    ],
+    "description": "三个漏斗层依次接收数据，收窄的出口落下一颗转化点。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2420,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#bd631b",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-quartile-box",
+    "category": "icon-data",
+    "title": "箱线分布",
+    "english": "Box Plot",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "统计",
+      "分布",
+      "中位数",
+      "四分位",
+      "boxplot",
+      "median",
+      "quartile"
+    ],
+    "description": "样本上下界先拉开，四分位箱体扩张，中位线随后移到新位置。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#4e68cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-chart-column-increasing",
+    "category": "icon-data",
+    "title": "柱形增长",
+    "english": "Rising Bars",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "chart-column-increasing",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「柱形增长」各列从基线交错升起，停稳后复位。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-chart-pie",
+    "category": "icon-data",
+    "title": "饼图切片",
+    "english": "Chart Pie",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "chart-pie",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「饼图切片」沿图形中心分离，再重新拼合。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-chart-scatter",
+    "category": "icon-data",
+    "title": "散点分布",
+    "english": "Chart Scatter",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "chart-scatter",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「散点分布」内部亮起，短线从四周向外迸发。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-chart-radar",
+    "category": "icon-data",
+    "title": "雷达轮廓",
+    "english": "Chart Radar",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "chart-radar",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「雷达轮廓」内部转动，外轮廓保持稳定。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-chart-line",
+    "category": "icon-data",
+    "title": "折线走势",
+    "english": "Chart Line",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "chart-line",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「折线走势」亮线沿轮廓行进，带出笔画转折。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-chart-gantt",
+    "category": "icon-data",
+    "title": "甘特进度",
+    "english": "Chart Gantt",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "chart-gantt",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「甘特进度」横条从左到右依次延伸。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-trending-up",
+    "category": "icon-data",
+    "title": "趋势上扬",
+    "english": "Uptrend",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "trending-up",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「趋势上扬」蓄力后斜向右上方冲出，再回到起点。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2000,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-gauge",
+    "category": "icon-data",
+    "title": "仪表指针",
+    "english": "Dial Gauge",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "gauge",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「仪表指针」指针绕轴摆动，越过目标后轻轻回拨。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2000,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#9d4f9c",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-list-filter",
+    "category": "icon-data",
+    "title": "列表筛选",
+    "english": "List Filter",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "list-filter",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「列表筛选」横向收紧，再弹开恢复原宽。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1600,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-kanban",
+    "category": "icon-data",
+    "title": "看板泳道",
+    "english": "Kanban",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "kanban",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「看板泳道」各列从基线交错升起，停稳后复位。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-layout-dashboard",
+    "category": "icon-data",
+    "title": "仪表面板",
+    "english": "Dashboard",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "layout-dashboard",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「仪表面板」各层依次拉开距离，再滑回原位。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-workflow",
+    "category": "icon-data",
+    "title": "工作流转",
+    "english": "Workflow",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "workflow",
+      "数据布局",
+      "Data"
+    ],
+    "description": "「工作流转」高亮笔画沿路径流动，从一端传到另一端。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-card-refund",
+    "category": "icon-shop",
+    "title": "原路退款",
+    "english": "Card Refund",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "金额",
+      "退回",
+      "银行卡",
+      "支付",
+      "refund",
+      "return"
+    ],
+    "description": "退款箭头折回银行卡，硬币沿回程落入卡内，余额条随即变长。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2560,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#128065",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-shopping-cart",
+    "category": "icon-shop",
+    "title": "购物车",
+    "english": "Shopping Cart",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "shopping-cart",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「购物车」先反向蓄力，再向右滑动并缓缓回位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1850,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-store",
+    "category": "icon-shop",
+    "title": "店铺开门",
+    "english": "Store",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "store",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「店铺开门」从折叠状态向外展开，再收回到原位。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1950,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-badge-percent",
+    "category": "icon-shop",
+    "title": "折扣优惠",
+    "english": "Badge Percent",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "badge-percent",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「折扣优惠」向一侧旋开，略微越过终点再归位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-gift",
+    "category": "icon-shop",
+    "title": "礼物拆封",
+    "english": "Gift",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "gift",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「礼物拆封」内部亮起，短线从四周向外迸发。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2500,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-receipt-text",
+    "category": "icon-shop",
+    "title": "账单明细",
+    "english": "Receipt Text",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "receipt-text",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「账单明细」短笔画按阅读顺序逐行写入。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 1950,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-wallet",
+    "category": "icon-shop",
+    "title": "钱包打开",
+    "english": "Wallet",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "wallet",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「钱包打开」从折叠状态向外展开，再收回到原位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-credit-card-check",
+    "category": "icon-shop",
+    "title": "支付成功",
+    "english": "Card Accepted",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "credit-card-check",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「支付成功」对勾从短边开始写入，落笔时略微加粗。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-coins",
+    "category": "icon-shop",
+    "title": "金币翻转",
+    "english": "Coins",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "coins",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「金币翻转」沿竖轴翻至背面，再转回正面。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-qr-code",
+    "category": "icon-shop",
+    "title": "二维码",
+    "english": "QR Code",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "qr-code",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「二维码」色块从底边升起，沿轮廓渐次显现。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2500,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-scan-barcode",
+    "category": "icon-shop",
+    "title": "商品扫码",
+    "english": "Scan Barcode",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "scan-barcode",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「商品扫码」一道细光从上到下扫过轮廓。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-package-check",
+    "category": "icon-shop",
+    "title": "包裹签收",
+    "english": "Package Check",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "package-check",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「包裹签收」沿原笔画逐笔勾出轮廓。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2350,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-truck",
+    "category": "icon-shop",
+    "title": "物流配送",
+    "english": "Truck",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "truck",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「物流配送」先反向蓄力，再向右滑动并缓缓回位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-warehouse",
+    "category": "icon-shop",
+    "title": "仓库存放",
+    "english": "Warehouse",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "warehouse",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「仓库存放」向上提起后落下，底部受力回弹。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2000,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-trophy",
+    "category": "icon-shop",
+    "title": "颁奖升杯",
+    "english": "Trophy",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "trophy",
+      "商务支付",
+      "Commerce"
+    ],
+    "description": "「颁奖升杯」向上抬起并悬停片刻，再轻轻放下。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-metro-change",
+    "category": "icon-travel",
+    "title": "地铁换乘",
+    "english": "Metro Transfer",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "换线",
+      "轨道",
+      "车站",
+      "地铁",
+      "transit",
+      "interchange"
+    ],
+    "description": "乘客沿斜线到站，在换乘圆环内停留，再切换到横向线路。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2860,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#077da1",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-windshield-wipe",
+    "category": "icon-travel",
+    "title": "雨刮扫水",
+    "english": "Windshield Wiper",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "车辆",
+      "雨天",
+      "前挡风玻璃",
+      "汽车",
+      "wiper",
+      "driving",
+      "rain"
+    ],
+    "description": "雨刷绕底座摆动，三颗雨滴在刮片经过时依次消失，回程后重新凝结。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2520,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#186cb4",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-location",
+    "category": "icon-travel",
+    "title": "坐标落波",
+    "english": "Map Ripple",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "定位",
+      "地图",
+      "坐标",
+      "位置",
+      "location",
+      "map",
+      "gps"
+    ],
+    "description": "定位标记落地后压扁回弹，椭圆波纹从针尖向外扩散。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#e35747",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-map",
+    "category": "icon-travel",
+    "title": "地图折叠",
+    "english": "Map",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "map",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「地图折叠」从折叠状态向外展开，再收回到原位。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1950,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-globe",
+    "category": "icon-travel",
+    "title": "环球浏览",
+    "english": "Globe Icon",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "globe",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「环球浏览」经线在球面内收拢再展开，模拟地球自转。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2000,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-plane-takeoff",
+    "category": "icon-travel",
+    "title": "客机离港",
+    "english": "Plane Takeoff",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "plane-takeoff",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「客机离港」蓄力后斜向右上方冲出，再回到起点。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-car",
+    "category": "icon-travel",
+    "title": "汽车前行",
+    "english": "Car",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "car",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「汽车前行」先反向蓄力，再向右滑动并缓缓回位。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-train-front",
+    "category": "icon-travel",
+    "title": "列车到站",
+    "english": "Train Front",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "train-front",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「列车到站」从中心向外放大，停稳后缩回。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1800,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-bike",
+    "category": "icon-travel",
+    "title": "骑行单车",
+    "english": "Bike",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "bike",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「骑行单车」车轮向前滚动，车身经过轻微起伏。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-ship",
+    "category": "icon-travel",
+    "title": "轮船航行",
+    "english": "Ship",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "ship",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「轮船航行」向两侧交替倾斜，回到水平位置。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1850,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-luggage",
+    "category": "icon-travel",
+    "title": "旅行行李",
+    "english": "Luggage",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "luggage",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「旅行行李」向两侧交替倾斜，回到水平位置。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-footprints",
+    "category": "icon-travel",
+    "title": "行走足迹",
+    "english": "Footprints",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "footprints",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「行走足迹」左右脚印错开半拍，轮流向前。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-hotel",
+    "category": "icon-travel",
+    "title": "酒店入住",
+    "english": "Hotel",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "hotel",
+      "地图出行",
+      "Travel"
+    ],
+    "description": "「酒店入住」向上抬起并悬停片刻，再轻轻放下。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-rain-gauge",
+    "category": "icon-nature",
+    "title": "雨量采集",
+    "english": "Rain Gauge",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "降水",
+      "刻度",
+      "量筒",
+      "测量",
+      "precipitation",
+      "rainfall",
+      "gauge"
+    ],
+    "description": "雨滴先后落入量筒，水位每接住一滴就升高一格。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.2",
+    "defaults": {
+      "duration": 2950,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#177fa7",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-eclipse",
+    "category": "icon-nature",
+    "title": "日月交替",
+    "english": "Sun to Moon",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "日夜",
+      "太阳",
+      "月亮",
+      "深色模式",
+      "切换",
+      "主题",
+      "theme",
+      "dark",
+      "light"
+    ],
+    "description": "光芒旋转收起，一轮弧影掠过太阳，留下新月和两颗星。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2900,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#7351db",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-sun",
+    "category": "icon-nature",
+    "title": "阳光四射",
+    "english": "Sun",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "sun",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「阳光四射」绕中心旋转一圈，停顿后重复。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2000,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-moon-star",
+    "category": "icon-nature",
+    "title": "星月相伴",
+    "english": "Moon Star",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "moon-star",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「星月相伴」星芒旋转收拢，随后伸长闪亮。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#3265dc",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-cloud-rain",
+    "category": "icon-nature",
+    "title": "细雨落下",
+    "english": "Cloud Rain",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "cloud-rain",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「细雨落下」雨滴从云下错落滑下，逐渐消隐。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-wind",
+    "category": "icon-nature",
+    "title": "风吹流线",
+    "english": "Wind",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "wind",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「风吹流线」高亮笔画沿路径流动，从一端传到另一端。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-cloud-lightning",
+    "category": "icon-nature",
+    "title": "雷电闪烁",
+    "english": "Lightning",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "cloud-lightning",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「雷电闪烁」亮色在轮廓内短暂闪过，再柔和淡出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-rainbow",
+    "category": "icon-nature",
+    "title": "彩虹渐现",
+    "english": "Rainbow",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "rainbow",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「彩虹渐现」沿原笔画逐笔勾出轮廓。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-snowflake",
+    "category": "icon-nature",
+    "title": "雪花旋落",
+    "english": "Snowflake",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "snowflake",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「雪花旋落」沿曲线缓慢旋落，再从上方出现。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-thermometer",
+    "category": "icon-nature",
+    "title": "温度上升",
+    "english": "Thermometer",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "thermometer",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「温度上升」从底部向上伸展，顶部轻弹后停稳。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2000,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-sprout",
+    "category": "icon-nature",
+    "title": "嫩芽破土",
+    "english": "Sprout",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "sprout",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「嫩芽破土」从底部向上伸展，顶部轻弹后停稳。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-waves-horizontal",
+    "category": "icon-nature",
+    "title": "水波荡漾",
+    "english": "Waves Horizontal",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "waves-horizontal",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「水波荡漾」各部分错开节拍，形成一轮起伏。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-flame",
+    "category": "icon-nature",
+    "title": "火苗摇曳",
+    "english": "Flame",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "flame",
+      "自然天气",
+      "Nature"
+    ],
+    "description": "「火苗摇曳」底部保持稳定，上端来回轻摆。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2050,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#118374",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-coffee",
+    "category": "icon-life",
+    "title": "咖啡热气",
+    "english": "Coffee",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "coffee",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「咖啡热气」水汽向上盘旋，逐渐淡出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-pizza",
+    "category": "icon-life",
+    "title": "披萨一角",
+    "english": "Pizza",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "pizza",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「披萨一角」沿图形中心分离，再重新拼合。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2400,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-apple",
+    "category": "icon-life",
+    "title": "苹果落下",
+    "english": "Apple",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "apple",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「苹果落下」向上提起后落下，底部受力回弹。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-cooking-pot",
+    "category": "icon-life",
+    "title": "炖锅开盖",
+    "english": "Cooking Pot",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "cooking-pot",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「炖锅开盖」锅盖轻轻抬起，两股热气从缝隙中冒出。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-ice-cream-cone",
+    "category": "icon-life",
+    "title": "甜筒冰淇淋",
+    "english": "Ice Cream Cone",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "ice-cream-cone",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「甜筒冰淇淋」向下压低，稍作停顿后恢复。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-cake",
+    "category": "icon-life",
+    "title": "生日蜡烛",
+    "english": "Cake",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "cake",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「生日蜡烛」亮色在轮廓内短暂闪过，再柔和淡出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2350,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-lamp",
+    "category": "icon-life",
+    "title": "台灯点亮",
+    "english": "Lamp",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "lamp",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「台灯点亮」亮色在轮廓内短暂闪过，再柔和淡出。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-washing-machine",
+    "category": "icon-life",
+    "title": "洗衣滚筒",
+    "english": "Washing Machine",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "washing-machine",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「洗衣滚筒」内部沿环形轨迹搅动。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8252cf",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-dumbbell",
+    "category": "icon-life",
+    "title": "哑铃举起",
+    "english": "Dumbbell",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "dumbbell",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「哑铃举起」向上抬起并悬停片刻，再轻轻放下。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d33f6d",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-cat",
+    "category": "icon-life",
+    "title": "猫咪眨眼",
+    "english": "Cat",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "cat",
+      "生活美食",
+      "Lifestyle"
+    ],
+    "description": "「猫咪眨眼」眼睛迅速眨两下，随后恢复原状。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-progress-done",
+    "category": "icon-status",
+    "title": "加载完成",
+    "english": "Progress Check",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "进度",
+      "完成",
+      "加载",
+      "成功",
+      "loading",
+      "done"
+    ],
+    "description": "进度弧加速绕行，圆环合拢时轻弹一下，中央随即画出对勾。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2450,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#13886b",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-radar-watch",
+    "category": "icon-status",
+    "title": "雷达巡检",
+    "english": "Radar Watch",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "检测",
+      "监控",
+      "扫描",
+      "radar",
+      "scan",
+      "sweep"
+    ],
+    "description": "扇形光束匀速扫过刻度，两个目标在光束经过时依次亮起。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 3100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#177fb5",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-passcode-ok",
+    "category": "icon-status",
+    "title": "口令验证",
+    "english": "PIN Accepted",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "密码",
+      "输入",
+      "密码框",
+      "验证码",
+      "password",
+      "passcode",
+      "pin"
+    ],
+    "description": "三枚密码圆点逐个敲入，向中心合拢后变成确认勾。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2450,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8153ca",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-wifi-retry",
+    "category": "icon-status",
+    "title": "网络重连",
+    "english": "Reconnect",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "恢复",
+      "无线",
+      "网络",
+      "WiFi",
+      "retry",
+      "reconnect"
+    ],
+    "description": "重试箭头转动一周，信号从内到外逐层恢复。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2350,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#376cd6",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-firewall-build",
+    "category": "icon-status",
+    "title": "防火墙",
+    "english": "Firewall Rise",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "防护",
+      "砖墙",
+      "火焰",
+      "protection",
+      "firewall"
+    ],
+    "description": "两层砖墙交错合拢，墙顶的火苗重新窜起。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2250,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d25a29",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-badge-tap",
+    "category": "icon-status",
+    "title": "门禁感应",
+    "english": "Badge Tap",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "门卡",
+      "感应",
+      "工卡",
+      "刷卡",
+      "NFC",
+      "access",
+      "badge"
+    ],
+    "description": "门卡靠近读卡器，感应波从卡面传向读头，指示灯亮起。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#0d888b",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-hush-moon",
+    "category": "icon-status",
+    "title": "免打扰",
+    "english": "Quiet Mode",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "睡眠",
+      "勿扰",
+      "月亮",
+      "静音",
+      "snooze",
+      "sleep",
+      "quiet"
+    ],
+    "description": "月牙缓缓摇晃，两个睡眠符号一前一后向右上方飘散。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 3200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#6958c6",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-puzzle-fit",
+    "category": "icon-status",
+    "title": "拼图校验",
+    "english": "Puzzle Fit",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "拼图",
+      "验证",
+      "人机验证",
+      "puzzle",
+      "captcha",
+      "拼图验证"
+    ],
+    "description": "右侧拼图抬起，沿水平方向嵌回凹槽，接缝上下闪出短线。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.1",
+    "defaults": {
+      "duration": 2300,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d17c16",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-eye",
+    "category": "icon-status",
+    "title": "目光轻眨",
+    "english": "Glance & Blink",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "眼睛",
+      "可见",
+      "密码",
+      "显示",
+      "眨眼",
+      "eye",
+      "visibility",
+      "password"
+    ],
+    "description": "瞳孔左右扫视，上下眼睑快速合拢，再慢慢睁开。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2550,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#20808a",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-unlock",
+    "category": "icon-status",
+    "title": "锁梁弹开",
+    "english": "Shackle Swing",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "解锁",
+      "密码",
+      "锁头",
+      "lock",
+      "unlock",
+      "access"
+    ],
+    "description": "锁芯转动，锁梁先向上弹起，再绕左侧转轴翻开。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2000,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#8660cc",
+      "trigger": "click",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-shield-check",
+    "category": "icon-status",
+    "title": "安全验证",
+    "english": "Verified Shield",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "shield-check",
+      "状态安全",
+      "Status"
+    ],
+    "description": "「安全验证」沿原笔画逐笔勾出轮廓。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#5265cd",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-triangle-exclamation-point",
+    "category": "icon-status",
+    "title": "警告提示",
+    "english": "Warning",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "triangle-exclamation-point",
+      "状态安全",
+      "Status"
+    ],
+    "description": "「警告提示」左右快速摆动，逐次减小振幅。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 1750,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "hover",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-hourglass",
+    "category": "icon-status",
+    "title": "沙漏翻转",
+    "english": "Hourglass Icon",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "hourglass",
+      "状态安全",
+      "Status"
+    ],
+    "description": "「沙漏翻转」沿竖轴翻至背面，再转回正面。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#d57911",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-fingerprint-pattern",
+    "category": "icon-status",
+    "title": "指纹识别",
+    "english": "Fingerprint Icon",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "fingerprint-pattern",
+      "状态安全",
+      "Status"
+    ],
+    "description": "「指纹识别」一道细光从上到下扫过轮廓。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2200,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-scan-face",
+    "category": "icon-status",
+    "title": "人脸识别",
+    "english": "Scan Face",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "scan-face",
+      "状态安全",
+      "Status"
+    ],
+    "description": "「人脸识别」扫描线下移时眼睛轻眨，随后露出笑容。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2150,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-battery-low",
+    "category": "icon-status",
+    "title": "低电量",
+    "english": "Battery Low",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "battery-low",
+      "状态安全",
+      "Status"
+    ],
+    "description": "「低电量」亮色在轮廓内短暂闪过，再柔和淡出。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#197da8",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-calendar-check",
+    "category": "icon-status",
+    "title": "日程完成",
+    "english": "Calendar Check",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "calendar-check",
+      "状态安全",
+      "Status"
+    ],
+    "description": "「日程完成」沿原笔画逐笔勾出轮廓。",
+    "level": 2,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2400,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#c1573a",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
+  },
+  {
+    "id": "icon-clock",
+    "category": "icon-status",
+    "title": "时钟走针",
+    "english": "Clock",
+    "tags": [
+      "小图标",
+      "SVG",
+      "icon animation",
+      "clock",
+      "状态安全",
+      "Status"
+    ],
+    "description": "「时钟走针」指针绕轴摆动，越过目标后轻轻回拨。",
+    "level": 1,
+    "engine": "CSS",
+    "release": "0.12.0",
+    "defaults": {
+      "duration": 2100,
+      "delay": 0,
+      "scale": 1.5,
+      "color": "#198353",
+      "trigger": "loop",
+      "easing": "ease-in-out"
+    }
   }
 ]

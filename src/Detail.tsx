@@ -1,3 +1,4 @@
+import { iconSize } from './motion/icon'
 import { Language } from './Language'
 import { download, downloadCatalog } from './download'
 import { language, t } from './i18n'
@@ -8,6 +9,7 @@ import type { MotionOptions } from './motion/Player'
 import { Icon } from './Icon'
 import {
   type Item,
+  isIcon,
   examplesFor,
   variantsFor,
   sceneTitleFor,
@@ -183,6 +185,7 @@ export function Detail(props: DetailProps) {
               {code && !!source && (
                 <button
                   class="icon-btn"
+                  aria-label={t('download')}
                   title={t('download')}
                   onClick={() => download(componentName(item) + '.tsx', source)}
                 >
@@ -381,21 +384,38 @@ export function Detail(props: DetailProps) {
                 onInput={(e) => change({ delay: +e.currentTarget.value })}
               />
             </label>
-            <label class="slider">
-              <span>
-                {t('scale')}
-                <output>{Math.round(options.scale * 100)}%</output>
-              </span>
-              <input
-                aria-label={t('scale')}
-                type="range"
-                min="0.5"
-                max="1.5"
-                step="0.01"
-                value={options.scale}
-                onInput={(e) => change({ scale: +e.currentTarget.value })}
-              />
-            </label>
+            {isIcon(item.category) ? (
+              <div class="icon-size" role="group" aria-label={t('iconSize')}>
+                {t('iconSize')}
+                <div class="segmented">
+                  {[16, 20, 24, 32, 40, 48].map((size) => (
+                    <button
+                      class={options.scale * iconSize === size ? 'selected' : ''}
+                      aria-pressed={String(options.scale * iconSize === size)}
+                      onClick={() => change({ scale: size / iconSize })}
+                    >
+                      {size}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ) : (
+              <label class="slider">
+                <span>
+                  {t('scale')}
+                  <output>{Math.round(options.scale * 100)}%</output>
+                </span>
+                <input
+                  aria-label={t('scale')}
+                  type="range"
+                  min="0.5"
+                  max="1.5"
+                  step="0.01"
+                  value={options.scale}
+                  onInput={(e) => change({ scale: +e.currentTarget.value })}
+                />
+              </label>
+            )}
             <div class="select-row">
               {t('easing')}
               <Select

@@ -10,6 +10,19 @@ export const categories = [
   ['card', '卡片动效', 'cards'],
   ['background', '背景动效', 'image'],
   ['loading', '加载动效', 'loader'],
+  ['icon-actions', '常用操作', 'click'],
+  ['icon-arrows', '方向导航', 'compass'],
+  ['icon-files', '文件文档', 'folder'],
+  ['icon-social', '社交通信', 'bell'],
+  ['icon-media', '影音播放', 'play'],
+  ['icon-devices', '设备科技', 'code'],
+  ['icon-design', '设计编辑', 'magic'],
+  ['icon-data', '数据布局', 'chart'],
+  ['icon-shop', '商务支付', 'cards'],
+  ['icon-travel', '地图出行', 'pointer'],
+  ['icon-nature', '自然天气', 'image'],
+  ['icon-life', '生活美食', 'smile'],
+  ['icon-status', '状态安全', 'state'],
   ['form', '表单动效', 'form'],
   ['navigation', '导航动效', 'compass'],
   ['overlay', '弹层动效', 'popup'],
@@ -32,8 +45,25 @@ export const categories = [
   ['particles', '粒子特效', 'dots'],
   ['three', '3D 动效', 'box'],
 ] as const
+export const iconCategories = [
+  'icon-actions',
+  'icon-arrows',
+  'icon-files',
+  'icon-social',
+  'icon-media',
+  'icon-devices',
+  'icon-design',
+  'icon-data',
+  'icon-shop',
+  'icon-travel',
+  'icon-nature',
+  'icon-life',
+  'icon-status',
+] as const
+export const isIcon = (category: string) => category.startsWith('icon-')
 export const sections = [
   ['基础动效', ['text', 'button', 'card', 'background', 'loading']],
+  ['图标动效', iconCategories],
   ['组件交互', ['form', 'navigation', 'overlay', 'list', 'table', 'feedback', 'layout']],
   ['高级交互', ['pointer', 'transition', 'scroll', 'drag', 'gesture']],
   ['业务场景', ['chart', 'file', 'editor', 'state', 'ai', 'workflow']],
@@ -41,6 +71,7 @@ export const sections = [
 ] as const
 const englishSections: Record<(typeof sections)[number][0], string> = {
   基础动效: 'Essentials',
+  图标动效: 'Animated icons',
   组件交互: 'Components',
   高级交互: 'Interactions',
   业务场景: 'App scenarios',
@@ -128,6 +159,7 @@ export function searchScenes(query: string, matches: (item: Item) => boolean = (
 }
 
 export const featuredGroups = [
+  ['icon-quick-fan', 'icon-search', 'icon-folder', 'icon-flight', 'icon-play', 'icon-unlock'],
   ['shimmer', 'pulse-bars', 'press', 'lift', 'drifting-grid', 'eyes'],
   ['push', 'fade-up', 'neural-orb-bloom', 'float-label-grow', 'sprint-drop-movesnap', 'tab-focus-pulse'],
   [
@@ -160,6 +192,19 @@ export const featureIds = featuredGroups.flat()
 const englishCategories: Record<Item['category'], string> = {
   text: 'Text',
   button: 'Buttons',
+  'icon-actions': 'Actions',
+  'icon-arrows': 'Directions',
+  'icon-files': 'Documents',
+  'icon-social': 'Social',
+  'icon-media': 'Media',
+  'icon-devices': 'Devices',
+  'icon-design': 'Design',
+  'icon-data': 'Data',
+  'icon-shop': 'Commerce',
+  'icon-travel': 'Travel',
+  'icon-nature': 'Nature',
+  'icon-life': 'Lifestyle',
+  'icon-status': 'Status & security',
   card: 'Cards',
   background: 'Backgrounds',
   loading: 'Loading',
