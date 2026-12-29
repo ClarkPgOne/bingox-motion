@@ -120,7 +120,12 @@ function Card(props: {
   )
 }
 
-const docs = 'https://github.com/ClarkPgOne/bingox'
+// Preserve the parent site's base path on embedded and local mirrors.
+const frameworkURL = /\/motion\/(?:index\.html)?$/.test(location.pathname)
+  ? '../'
+  : location.hostname === 'motion.bingox.tech'
+    ? 'https://bingox.tech/'
+    : 'https://github.com/ClarkPgOne/bingox'
 type Group = { key: string; title: string; entries: Item[] }
 const menuGroups = sections
   .map(([title, keys]) => ({
@@ -369,7 +374,7 @@ export default function App() {
             <Icon name="book" />
             {t('guide')}
           </button>
-          <a href={docs} target="_blank" rel="noopener noreferrer">
+          <a href={frameworkURL} target="_blank" rel="noopener noreferrer">
             <Icon name="code" />
             {t('framework')}
             <Icon name="external" size={15} />

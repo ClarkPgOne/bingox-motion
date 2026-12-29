@@ -1,5 +1,9 @@
 # BingoX Motion
 
+[Motion](https://motion.bingox.tech/) · [Icons](https://icons.bingox.tech/) · [BingoX](https://bingox.tech/) · [BingoX UI](https://ui.bingox.tech/)
+
+These addresses are reserved for the full gallery and its icon collection. Public launch is pending.
+
 Explore **1,200 interactive CSS animations across 36 categories**, built with [BingoX](https://github.com/ClarkPgOne/bingox). Search by name, tag, or component in English or Simplified Chinese. Adjust the timing and colors, then copy the source or download a standalone TSX component with your settings.
 
 ## Animated icons

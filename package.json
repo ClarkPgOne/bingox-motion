@@ -1,5 +1,6 @@
 {
   "name": "bingox-motion",
+  "homepage": "https://motion.bingox.tech/",
   "private": true,
   "type": "module",
   "scripts": {
