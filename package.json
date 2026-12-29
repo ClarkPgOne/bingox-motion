@@ -1,0 +1,28 @@
+{
+  "name": "bingox-motion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "test": "node --test tests/catalog.test.mjs",
+    "test:browser": "npm run build && node tests/browser.mjs",
+    "add:effect": "node scripts/add-effect.mjs"
+  },
+  "dependencies": {
+    "@bingox/router": "file:vendor/router",
+    "@bingox/store": "file:vendor/store",
+    "@bingox/ui": "file:public/bingox-ui-0.1.0.tgz",
+    "bingox": "file:vendor/core"
+  },
+  "devDependencies": {
+    "@bingox/vite-plugin": "file:vendor/vite-plugin",
+    "playwright": "1.55.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.7"
+  },
+  "version": "0.10.2",
+  "license": "MIT"
+}

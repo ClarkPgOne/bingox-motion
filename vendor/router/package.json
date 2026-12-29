@@ -1,0 +1,13 @@
+{
+  "name": "@bingox/router",
+  "license": "MIT",
+  "version": "1.7.0",
+  "type": "module",
+  "private": true,
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "sideEffects": false,
+  "peerDependencies": {
+    "bingox": "1.7.0"
+  }
+}

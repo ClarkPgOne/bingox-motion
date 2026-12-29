@@ -1,0 +1,23 @@
+{
+  "name": "@bingox/store",
+  "license": "MIT",
+  "version": "1.7.0",
+  "type": "module",
+  "private": true,
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    },
+    "./debug": {
+      "types": "./debug.d.ts",
+      "import": "./debug.js"
+    }
+  },
+  "peerDependencies": {
+    "bingox": "1.7.0"
+  }
+}
