@@ -1,35 +1,49 @@
 # BingoX Motion
 
-An open-source collection of 1,000 interactive CSS animations in 23 categories, built with [BingoX](https://github.com/ClarkPgOne/bingox). Explore the bilingual gallery, change timing and colors, then copy an example or download it as a TypeScript component.
+Explore **1,000 interactive CSS animations across 23 categories**, built with [BingoX](https://github.com/ClarkPgOne/bingox). Search by name, tag, or component in English or Simplified Chinese. Adjust the timing and colors, then copy the source or download a standalone TSX component with your settings.
 
-BingoX Motion 公开版收录 23 个分类、1,000 个独立场景。可以按中英文名称、标签和组件搜索，在线调整参数，再复制或下载 TSX 源码。
+## Run the gallery
 
-## Run the gallery · 本地预览
-
-Use Node.js 22.18 or later and npm. The local BingoX 1.7 runtime and matching Vite plugin are included in `vendor/`.
+Use Node.js 22.18 or later and npm. The repository includes the BingoX 1.7 runtime and matching Vite plugin in `vendor/`.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open the address printed by Vite. Add `#shimmer` to open the [shimmer example](src/effects/shimmer.tsx) directly. For an example using [BingoX UI](https://github.com/ClarkPgOne/bingox-ui), install the UI archive bundled with the gallery in the destination app.
+Open the URL printed by Vite. Append `#shimmer` to jump to the [Shimmer example](src/effects/shimmer.tsx).
+
+## Use an example in your app
+
+The gallery installs its dependencies with `npm ci`. If you copy an example marked **BingoX UI** into another project, copy [the bundled UI archive](public/bingox-ui-0.1.0.tgz) to that project's `public/` directory and run this command from the project root.
 
 ```sh
 npm install ./public/bingox-ui-0.1.0.tgz
 ```
 
-展示页使用与示例匹配的 UI 安装包。运行本站只需执行 `npm ci`。复制带有 UI 标识的示例到其他项目时，请同时复制上面的安装包，使用同一份 BingoX 运行时。
+Make sure the app and [BingoX UI](https://github.com/ClarkPgOne/bingox-ui) share one instance of the BingoX runtime.
 
-## Project layout · 项目结构
+## Project layout
 
-- [catalog.json](catalog.json) lists the included effects, tags, controls and defaults.
-- [src/effects](src/effects) contains one TSX implementation per scene.
-- [src/motion](src/motion) contains the player, timing logic and rendering adapters.
-- [src/source.ts](src/source.ts) assembles a standalone component for the current settings.
-- [src/i18n](src/i18n) contains gallery text and English scene descriptions.
+| Path | Contents |
+| --- | --- |
+| [catalog.json](catalog.json) | Animation metadata, tags, controls, and defaults |
+| [src/effects](src/effects) | One TSX implementation per scene |
+| [src/motion](src/motion) | Player, timing logic, and rendering adapters |
+| [src/source.ts](src/source.ts) | Code that assembles a standalone component from the current settings |
+| [src/i18n](src/i18n) | Gallery text and English scene descriptions |
 
-## Checks · 检查
+## Contribute an animation
+
+Choose an unused ID, a category, and a title. For example, scaffold a loading effect with the following command.
+
+```sh
+npm run add:effect -- glow-dot loading "Glowing Dot"
+```
+
+Complete `src/effects/glow-dot.tsx`. In `catalog.json`, replace the placeholder title and description with Simplified Chinese text and set `english` to the English title. Add the English description to `src/i18n/descriptions.json`, then run the checks.
+
+## Checks
 
 ```sh
 npm test
@@ -38,8 +52,8 @@ npx playwright install chromium firefox webkit
 npm run test:browser
 ```
 
-The catalog tests compile the standalone exports. Browser tests exercise the gallery and downloads. To contribute a CSS example, run `npm run add:effect -- glow-dot loading 呼吸光点`, finish the scene and both translations, then run the checks.
+Catalog tests compile the standalone exports. Browser tests exercise the gallery and downloads. Skip the browser installation step if the matching Playwright browsers are already installed.
 
 ## License
 
-[MIT](LICENSE). The bundled dependencies retain their own licenses.
+[MIT](LICENSE). Bundled dependencies retain their own licenses.
