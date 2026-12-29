@@ -35,6 +35,8 @@ try {
       for (const item of [
         items.find((row) => !row.components?.length),
         items.find((row) => row.components?.length),
+        items.find((row) => row.level === 3),
+        items.at(-1),
       ]) {
         await page.goto(url + '#' + item.id)
         await page.locator('.inspector .tabs button').nth(1).click()
@@ -42,6 +44,13 @@ try {
         const code = await page.locator('.inspector pre code').first().textContent()
         assert.ok(code.includes('export default function Motion'))
         if (item.components?.length) assert.ok(code.includes('@bingox/ui'))
+        if (item.level === 3) {
+          const exporting = page.waitForEvent('download')
+          await page.locator('.inspector .tabs .icon-btn').click()
+          const file = await exporting
+          assert.match(file.suggestedFilename(), /^Motion.+\.tsx$/)
+          assert.equal(await readFile(await file.path(), 'utf8'), code)
+        }
         await page.keyboard.press('Escape')
         await page.locator('.inspector').waitFor({ state: 'hidden' })
       }

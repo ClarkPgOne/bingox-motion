@@ -1,0 +1,576 @@
+import { Tag } from '@bingox/ui'
+import { uiBase, prepareUI } from '../motion/ui'
+export const css =
+  uiBase +
+  /* css */ `
+  .stage {
+    --warm: #ffad65;
+    --aqua: #45e8c1;
+    --aura: color-mix(in srgb, var(--ink) 26%, transparent);
+  }
+  .console {
+    display: grid;
+    gap: 10px;
+    min-width: 200px;
+    padding: 13px 16px;
+    isolation: isolate;
+    background: var(--paper);
+    border-left: 5px solid var(--ink);
+    box-shadow: 0 9px 22px #0203262a;
+    border-radius: 6px 16px 16px 6px;
+  }
+  .band,
+  .node,
+  .bay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    gap: 12px;
+    white-space: nowrap;
+    line-height: 1.25;
+    font-variant-numeric: tabular-nums;
+  }
+  .bay {
+    flex-direction: column;
+    gap: 7px;
+  }
+  .node {
+    position: relative;
+    border-radius: 9px;
+    gap: 4px;
+    font-weight: 650;
+  }
+  .node svg {
+    flex: none;
+  }
+  .copy {
+    font-size: 14px;
+    padding: 3px 4px;
+  }
+  .seal {
+    color: var(--inktext);
+    width: 35px;
+    height: 35px;
+    background: var(--soft);
+    border-radius: 12px;
+  }
+  .keycap {
+    font:
+      650 13px/1.25 ui-monospace,
+      monospace;
+    background: var(--bx-low);
+    box-shadow: 0 2px 0 var(--border);
+    padding: 6px 8px;
+  }
+  .field {
+    padding: 7px 11px;
+    border: 1px solid var(--ink);
+    box-shadow: 0 0 0 3px var(--aura);
+    min-width: 91px;
+    justify-content: flex-start;
+  }
+  .field i {
+    height: 16px;
+    width: 2px;
+    background: var(--ink);
+  }
+  .digits {
+    color: var(--inktext);
+    font-weight: 780;
+    font-size: 23px;
+    letter-spacing: -0.4px;
+  }
+  @keyframes phase1 {
+    0% {
+      transform: translate(0px, 0px) rotate(0deg) scale(1, 1);
+    }
+    50% {
+      transform: translate(-6px, 6px) rotate(0deg) scale(0.6, 0.6);
+    }
+    100% {
+      transform: translate(0px, 0px) rotate(0deg) scale(1, 1);
+    }
+  }
+  .beat1 {
+    animation: phase1 var(--d) var(--ease) calc(var(--d) * 0) infinite both;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  @keyframes phase2 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat2 {
+    animation: phase2 var(--d) var(--ease) calc(var(--d) * 0) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase3 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat3 {
+    animation: phase3 var(--d) var(--ease) calc(var(--d) * -0.14) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase4 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat4 {
+    animation: phase4 var(--d) var(--ease) calc(var(--d) * -0.28) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase5 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat5 {
+    animation: phase5 var(--d) var(--ease) calc(var(--d) * -0.42) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase6 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat6 {
+    animation: phase6 var(--d) var(--ease) calc(var(--d) * -0.08) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase7 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat7 {
+    animation: phase7 var(--d) var(--ease) calc(var(--d) * -0.22) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase8 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat8 {
+    animation: phase8 var(--d) var(--ease) calc(var(--d) * -0.36) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase9 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat9 {
+    animation: phase9 var(--d) var(--ease) calc(var(--d) * -0.5) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase10 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat10 {
+    animation: phase10 var(--d) var(--ease) calc(var(--d) * -0.16) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase11 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat11 {
+    animation: phase11 var(--d) var(--ease) calc(var(--d) * -0.3) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase12 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat12 {
+    animation: phase12 var(--d) var(--ease) calc(var(--d) * -0.44) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase13 {
+    0% {
+      stroke-dashoffset: 1;
+    }
+    20% {
+      stroke-dashoffset: 0.65;
+    }
+    40% {
+      stroke-dashoffset: 0.05;
+    }
+    60% {
+      stroke-dashoffset: 0;
+    }
+    80% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1;
+    }
+  }
+  .beat13 {
+    animation: phase13 var(--d) var(--ease) calc(var(--d) * -0.58) infinite both;
+    stroke-dasharray: 1;
+  }
+  @keyframes phase14 {
+    0% {
+      opacity: 0;
+      transform: scale(0.35) rotate(-20deg);
+    }
+    20% {
+      opacity: 0;
+      transform: scale(0.45);
+    }
+    40% {
+      opacity: 1;
+      transform: scale(1.18);
+    }
+    60% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    80% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(0.35) rotate(-20deg);
+    }
+  }
+  .beat14 {
+    animation: phase14 var(--d) var(--ease) calc(var(--d) * -0.08) infinite both;
+  }
+`
+export function Scene() {
+  return (
+    <section class="stage night" data-bx-theme="dark" ref={prepareUI}>
+      <div class="console">
+        <div class="band">
+          <div class="node  ">
+            <svg
+              width="100"
+              height="56"
+              viewBox="-50 -28 100 56"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              overflow="visible"
+            >
+              <rect x="-39" y="-22" width="78" height="44" rx="3" fill="var(--soft)" />
+              <path
+                d="M-37 16L-18 -6L-7 4L13 -15L38 17Z"
+                stroke="var(--inktext)"
+                stroke-width="1"
+                fill="var(--ink)"
+              />
+              <circle cx="-26" cy="-13" r="4" fill="var(--warm)" />
+              <g class="beat1">
+                <path
+                  d="M-32 -9V-20H-17M19 20H32V6M-32 9V20H-17M19 -20H32V-6"
+                  stroke="var(--fg)"
+                  stroke-width="3"
+                  fill="none"
+                />
+              </g>
+            </svg>
+          </div>
+          <div class="node  ">
+            <svg
+              width="100"
+              height="56"
+              viewBox="-50 -28 100 56"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              overflow="visible"
+            >
+              <path
+                class="beat2"
+                d="M-36 -17L35 -19.5"
+                stroke="var(--ink)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat3"
+                d="M-36 -17L35 -6.5"
+                stroke="var(--warm)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat4"
+                d="M-36 -17L35 6.5"
+                stroke="var(--aqua)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat5"
+                d="M-36 -17L35 19.5"
+                stroke="var(--ink)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat6"
+                d="M-36 0L35 -19.5"
+                stroke="var(--warm)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat7"
+                d="M-36 0L35 -6.5"
+                stroke="var(--aqua)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat8"
+                d="M-36 0L35 6.5"
+                stroke="var(--ink)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat9"
+                d="M-36 0L35 19.5"
+                stroke="var(--warm)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat10"
+                d="M-36 17L35 -19.5"
+                stroke="var(--aqua)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat11"
+                d="M-36 17L35 -6.5"
+                stroke="var(--ink)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat12"
+                d="M-36 17L35 6.5"
+                stroke="var(--warm)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <path
+                class="beat13"
+                d="M-36 17L35 19.5"
+                stroke="var(--aqua)"
+                stroke-width="1.7"
+                fill="none"
+                pathLength="1"
+              />
+              <circle cx="-36" cy="-17" r="5" fill="var(--fg)" />
+              <circle cx="-36" cy="0" r="5" fill="var(--fg)" />
+              <circle cx="-36" cy="17" r="5" fill="var(--fg)" />
+              <circle cx="35" cy="-19.5" r="4" fill="var(--ink)" />
+              <circle cx="35" cy="-6.5" r="4" fill="var(--ink)" />
+              <circle cx="35" cy="6.5" r="4" fill="var(--ink)" />
+              <circle cx="35" cy="19.5" r="4" fill="var(--ink)" />
+            </svg>
+          </div>
+        </div>
+        <div class="band">
+          <div class="node keycap ">Text</div>
+          <div class="node  beat14">
+            <Tag tone="primary" dot>
+              Aligned
+            </Tag>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

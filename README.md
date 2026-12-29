@@ -1,8 +1,8 @@
 # BingoX Motion
 
-An open-source collection of 500 interactive CSS animations in 23 categories, built with [BingoX](https://github.com/ClarkPgOne/bingox). Explore the bilingual gallery, change timing and colors, then copy an example or download it as a TypeScript component.
+An open-source collection of 1,000 interactive CSS animations in 23 categories, built with [BingoX](https://github.com/ClarkPgOne/bingox). Explore the bilingual gallery, change timing and colors, then copy an example or download it as a TypeScript component.
 
-BingoX Motion 公开版收录 23 个分类、500 个独立场景。可以按中英文名称、标签和组件搜索，在线调整参数，再复制或下载 TSX 源码。
+BingoX Motion 公开版收录 23 个分类、1,000 个独立场景。可以按中英文名称、标签和组件搜索，在线调整参数，再复制或下载 TSX 源码。
 
 ## Run the gallery · 本地预览
 

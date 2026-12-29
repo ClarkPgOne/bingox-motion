@@ -99,13 +99,15 @@ test('Every public scene, category and featured link resolves in the standalone 
       await server.ssrLoadModule('/src/catalog.ts')
     const files = await readdir('src/effects')
     assert.equal(scenes.length, catalog.length)
+    assert.ok(scenes.length >= 1000)
+    assert.equal(new Set(scenes.map((item) => item.category)).size, 23)
+    assert.ok(scenes.filter((item) => item.level === 3).length >= 262)
     assert.equal(new Set(featureIds).size, featureIds.length)
     assert.ok(catalog.some((item) => item.release === latestRelease))
     for (const id of featureIds) assert.ok(readLink('#' + id))
     for (const item of scenes) {
       assert.ok(files.includes(item.id + '.tsx'))
       assert.equal(item.engine, 'CSS')
-      assert.ok(item.level <= 2)
       assert.ok(!['creative', 'particles', 'three'].includes(item.category))
       assert.equal(readLink('#' + item.id).item.id, item.id)
     }
