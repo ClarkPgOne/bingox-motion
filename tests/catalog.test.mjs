@@ -100,11 +100,20 @@ test('Every public scene, category and featured link resolves in the standalone 
     const files = await readdir('src/effects')
     assert.equal(scenes.length, catalog.length)
     const icons = scenes.filter((item) => item.category.startsWith('icon-'))
-    assert.equal(scenes.length, 1200)
+    assert.equal(scenes.length, 680)
     assert.equal(icons.length, 200)
     assert.equal(new Set(icons.map((item) => item.category)).size, 13)
     assert.equal(new Set(scenes.map((item) => item.category)).size, 36)
-    assert.ok(scenes.filter((item) => item.level === 3).length >= 262)
+    assert.equal(scenes.filter((item) => item.level === 3).length, 68)
+    const descriptions = JSON.parse(await readFile('src/i18n/descriptions.json', 'utf8'))
+    assert.deepEqual(
+      Object.keys(descriptions).sort(),
+      scenes.map((item) => item.family || item.id).sort(),
+      'Descriptions must match the active catalog exactly',
+    )
+    for (const id of ['zoom', 'arc-gate-all', 'split-headline', 'scroll-tilt']) {
+      assert.equal(readLink('#' + id), undefined, id)
+    }
     assert.equal(new Set(featureIds).size, featureIds.length)
     assert.ok(catalog.some((item) => item.release === latestRelease))
     for (const id of featureIds) assert.ok(readLink('#' + id))
