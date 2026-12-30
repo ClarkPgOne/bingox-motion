@@ -2,6 +2,8 @@
 
 An open-source collection of 680 interactive CSS animations in 36 categories, built with [BingoX](https://github.com/ClarkPgOne/bingox). Explore the bilingual gallery, change timing and colors, then copy an example or download it as a TypeScript component.
 
+Select **Next set** in **Featured** to browse 24 examples grouped by use case. Each set shows six animations for landing pages, editing tools, travel, or audio.
+
 ## Animated icons
 
 Choose **Animated icons** or open `/?category=icon` to browse 200 icons in 13 categories. Try [Quick Menu](src/effects/icon-quick-fan.tsx), [Mirror Draw](src/effects/icon-mirror-draw.tsx), or [Windshield Wiper](src/effects/icon-windshield-wipe.tsx).

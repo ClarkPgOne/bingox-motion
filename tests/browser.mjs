@@ -24,6 +24,30 @@ try {
         await page.locator('.intro b').first().textContent(),
         items.length.toLocaleString('en'),
       )
+      const featured = page.locator('.section:first-of-type .card')
+      const topics = ['Landing pages', 'Editing tools', 'Travel', 'Audio']
+      const seen = new Set()
+      const expected = items.map((item) => item.id).sort()
+      const motionIds = (nodes) => nodes.map((node) => node.dataset.motion)
+      for (const [index, topic] of topics.entries()) {
+        assert.equal(await page.locator('.featured-topic').textContent(), topic)
+        assert.equal(await page.locator('.page-index').textContent(), index + 1 + '/' + topics.length)
+        const ids = await featured.evaluateAll(motionIds)
+        assert.equal(ids.length, 6)
+        for (const id of ids) {
+          assert.ok(!seen.has(id), id)
+          seen.add(id)
+        }
+        assert.deepEqual((await page.locator('.card').evaluateAll(motionIds)).sort(), expected)
+        await page.locator('.swap-feature').click()
+      }
+      assert.equal(await page.locator('.featured-topic').textContent(), topics[0])
+      const second = await featured.nth(1).getAttribute('data-motion')
+      await featured.first().locator('.card-name').click()
+      await page.locator('.inspector button[aria-label="Next"]').click()
+      assert.equal(new URL(page.url()).hash, '#' + second)
+      await page.keyboard.press('Escape')
+      await page.locator('.inspector').waitFor({ state: 'hidden' })
       const catalogDownload = page.waitForEvent('download')
       await page.locator('footer a[download]').evaluate((el) => el.click())
       const download = await catalogDownload
@@ -56,7 +80,9 @@ try {
       }
       await page.locator('.header button.language-picker').click()
       assert.equal(await page.locator('.intro h1').textContent(), '动效总览')
+      assert.equal(await page.locator('.featured-topic').textContent(), '产品首页')
       await page.goto(url + '?lang=zh&category=icon')
+      assert.equal(await page.locator('.featured-topic').count(), 0)
       const cards = page.locator('.card')
       await cards.first().waitFor()
       const icons = items.filter((item) => item.category.startsWith('icon-'))
@@ -91,7 +117,7 @@ try {
       assert.equal(file.suggestedFilename(), 'MotionIconCopyCheck.tsx')
       assert.equal(await readFile(await file.path(), 'utf8'), code)
       assert.deepEqual(errors, [])
-      console.log(engine.name(), 'catalog, icons, export, deep links and language passed')
+      console.log(engine.name(), 'catalog, featured sets, icons, export, deep links and language passed')
     } finally {
       await browser.close()
     }

@@ -137,7 +137,7 @@ const latestCount = scenes.filter((item) => firstReleaseOf(item) === latestRelea
 
 function groupResults(results: Item[], grouped: boolean, heading: string, batch: number): Group[] {
   if (!grouped) return [{ key: 'results', title: heading, entries: results }]
-  const selected = featuredGroups[batch].map((id) => byId.get(id)!).filter(Boolean)
+  const selected = featuredGroups[batch].ids.map((id) => byId.get(id)!).filter(Boolean)
   const featured = new Set(selected.map(sceneKey))
   return [
     { key: 'featured', title: t('featured'), entries: selected },
@@ -550,6 +550,11 @@ export default function App() {
             {groups[0].key === 'featured' && <Icon name="spark" filled={true} size={21} />}
             {groups[0].title}
             {groups[0].key === 'featured' && (
+              <span class="featured-topic" aria-live="polite">
+                {t(featuredGroups[batch].topic)}
+              </span>
+            )}
+            {groups[0].key === 'featured' && (
               <button
                 class="swap-feature"
                 title={t('nextGroup')}
@@ -756,13 +761,7 @@ export default function App() {
             autoplay={autoplay}
             canNavigate={groups.length > 1 || groups[0].entries.length > 1}
             navigate={(step) => {
-              const [first] = groups
-              // Keep the creative collection together when the highlights are a selection from it.
-              const creative =
-                first.key === 'featured' && first.entries.every((it) => sceneCategory(it) === 'creative')
-                  ? scenes.filter((item) => item.category === 'creative')
-                  : []
-              const all = distinctScenes([...creative, ...groups.flatMap((g) => g.entries)])
+              const all = distinctScenes(groups.flatMap((group) => group.entries))
               const at = all.findIndex((other) => sceneKey(other) === sceneKey(current().item))
               if (all.length) open(all[(Math.max(0, at) + step + all.length) % all.length].id)
             }}

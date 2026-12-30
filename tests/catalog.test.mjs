@@ -95,7 +95,7 @@ test('Bilingual metadata covers every animation and every variant', async () => 
 test('Every public scene, category and featured link resolves in the standalone gallery', async () => {
   const server = await loadServer()
   try {
-    const { featureIds, scenes, latestRelease, readLink, sceneKey } =
+    const { featureIds, featuredGroups, scenes, latestRelease, readLink, sceneKey } =
       await server.ssrLoadModule('/src/catalog.ts')
     const files = await readdir('src/effects')
     assert.equal(scenes.length, catalog.length)
@@ -116,7 +116,17 @@ test('Every public scene, category and featured link resolves in the standalone 
     }
     assert.equal(new Set(featureIds).size, featureIds.length)
     assert.ok(catalog.some((item) => item.release === latestRelease))
-    for (const id of featureIds) assert.ok(readLink('#' + id))
+    assert.equal(new Set(featuredGroups.map((group) => group.topic)).size, featuredGroups.length)
+    for (const { topic, ids } of featuredGroups) {
+      assert.equal(ids.length, 6, topic)
+      const categories = new Set()
+      for (const id of ids) {
+        const link = readLink('#' + id)
+        assert.ok(link, id)
+        categories.add(link.item.category)
+      }
+      assert.ok(categories.size >= 3, topic)
+    }
     for (const item of scenes) {
       assert.ok(files.includes(item.id + '.tsx'))
       assert.equal(item.engine, 'CSS')

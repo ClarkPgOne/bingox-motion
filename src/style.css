@@ -1227,6 +1227,39 @@ footer span {
 .popover .bx-select {
   width: 164px;
 }
+.featured-topic {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--muted);
+  padding-left: 12px;
+  border-left: 1px solid var(--stroke);
+  margin-left: 3px;
+}
+@media (max-width: 1050px) {
+  .toolbar h2:has(.featured-topic) {
+    display: grid;
+    grid-template-columns: auto auto;
+    row-gap: 0;
+  }
+  .toolbar h2:has(.featured-topic) > svg {
+    display: none;
+  }
+  .featured-topic {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 12px;
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .toolbar .swap-feature {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    min-height: 36px;
+    margin: 0;
+  }
+}
 .swap-feature {
   margin-left: 6px;
   color: var(--muted);

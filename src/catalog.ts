@@ -158,37 +158,41 @@ export function searchScenes(query: string, matches: (item: Item) => boolean = (
   return distinctScenes(ranked.filter(matches))
 }
 
+// Review each set as a group of six previews for one use case.
 export const featuredGroups = [
-  ['icon-quick-fan', 'icon-search', 'icon-folder', 'icon-flight', 'icon-play', 'icon-unlock'],
-  ['shimmer', 'pulse-bars', 'press', 'lift', 'drifting-grid', 'eyes'],
-  ['push', 'fade-up', 'neural-orb-bloom', 'float-label-grow', 'sprint-drop-movesnap', 'tab-focus-pulse'],
-  [
-    'suggest-method-fold',
-    'stock-table-shake',
-    'swipe-archive-leftwardsnap',
-    'mail-arrival-fall',
-    'confirm-panel-zoom',
-    'chunk-transfer-bars',
-  ],
-  [
-    'saving-toast-rise',
-    'empty-space-fan',
-    'split-pane-stretch',
-    'peak-sessions-slice',
-    'flow-approval-trace',
-    'typewriter',
-  ],
-  ['bounce', 'ripple', 'expand', 'sunrise', 'cursor-ring', 'iris'],
-  [
-    'reading-progress',
-    'answer-stream-type',
-    'strength-bars-grow',
-    'layer-index-sortsteps',
-    'trail-path-push',
-    'collab-caret-shift',
-  ],
-]
-export const featureIds = featuredGroups.flat()
+  {
+    topic: 'featuredLanding',
+    ids: ['shimmer', 'aurora', 'magnet', 'card-stack', 'day-toggle', 'pulse-bars'],
+  },
+  {
+    topic: 'featuredTools',
+    ids: [
+      'marker-edit',
+      'color-field-latch',
+      'duo-copy',
+      'icon-page-tear',
+      'collab-caret-shift',
+      'arc-font-preview',
+    ],
+  },
+  {
+    topic: 'featuredTravel',
+    ids: ['icon-globe', 'boarding-pass', 'scenic-depth', 'map-route', 'weather-front', 'gallery-slider'],
+  },
+  {
+    topic: 'featuredAudio',
+    ids: [
+      'vinyl-sleeve',
+      'play-pause',
+      'playlist-next-tint',
+      'track-trim-movebend',
+      'voice-capture',
+      'icon-headphones',
+    ],
+  },
+] as const
+export const featureIds = featuredGroups.flatMap(({ ids }) => [...ids])
+
 const englishCategories: Record<Item['category'], string> = {
   text: 'Text',
   button: 'Buttons',
